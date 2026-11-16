@@ -1,0 +1,8 @@
+{
+  "name": "mardi-gras-fyi",
+  "version": "0.8.0",
+  "description": "New Orleans Mardi Gras parade schedules, route maps, local advice and calendar export for Orleans Parish.",
+  "author": {"name": "Andrew Dunn", "email": "mardigras@dunn.us"},
+  "homepage": "https://mardigras.fyi/",
+  "keywords": ["mardi gras", "new orleans", "carnival", "parades", "travel"]
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "mardi-gras": {"type": "http", "url": "https://mardigras.fyi/mcp"}
+  }
+}

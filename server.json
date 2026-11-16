@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "fyi.mardigras/mardi-gras",
+  "title": "Mardi Gras FYI",
+  "description": "New Orleans Mardi Gras parade schedules, routes, local advice and calendar export. Free, no auth.",
+  "repository": {
+    "url": "https://github.com/andrewedunn/mardigras-fyi-mcp",
+    "source": "github"
+  },
+  "version": "0.8.0",
+  "websiteUrl": "https://mardigras.fyi/",
+  "icons": [
+    {
+      "src": "https://mardigras.fyi/assets/mcp/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://mardigras.fyi/assets/mcp/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mardigras.fyi/mcp"
+    }
+  ]
+}

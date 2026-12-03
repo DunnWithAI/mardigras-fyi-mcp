@@ -2,11 +2,15 @@
 
 <img src="assets/icon-512.png" alt="" width="96" height="96">
 
-New Orleans Mardi Gras parade schedules, route maps, local advice and calendar downloads for Orleans Parish, inside your AI assistant. Free, no account, read-only.
+New Orleans Mardi Gras parade schedules, route maps, Carnival Score walkability, local advice and calendar downloads for Orleans Parish, inside your AI assistant. Free, no account, read-only.
 
 - **Connector URL:** `https://mardigras.fyi/mcp` (Streamable HTTP, no authentication)
 - **Official MCP Registry name:** `fyi.mardigras/mardi-gras`
 - **Website:** https://mardigras.fyi/
+  - 2027 parade schedule: https://mardigras.fyi/parades/2027
+  - Key Carnival dates: https://mardigras.fyi/dates
+  - Carnival Score: https://mardigras.fyi/score
+  - API and developer docs: https://mardigras.fyi/developers
 - **Setup steps for each assistant:** https://mardigras.fyi/connect
 - **Privacy:** https://mardigras.fyi/privacy · **Terms:** https://mardigras.fyi/terms · **Support:** https://mardigras.fyi/support
 
@@ -34,7 +38,7 @@ Dates and times are New Orleans local time. A parade's time is when it leaves th
 
 ## Tools
 
-All tools are read-only. Only `get_walking_directions` reaches outside the dataset (it returns a Google Maps link). No tool takes your coordinates.
+Version 0.9.0 has 14 tools. All tools are read-only. Only `get_walking_directions` reaches outside the dataset (it returns a Google Maps link). No tool takes your coordinates.
 
 | Tool | What it does |
 | --- | --- |
@@ -49,6 +53,9 @@ All tools are read-only. Only `get_walking_directions` reaches outside the datas
 | `get_walking_directions` | A Google Maps walking link to a point on a route |
 | `open_carnival_calendar` | Opens the calendar and map view in hosts that show MCP App views |
 | `search_mentions` | Parade lookup used by that view's composer |
+| `get_carnival_score` | Carnival Score (0-100) and walking minutes to nearby parades and traditions for a street corner |
+| `compare_locations` | Side-by-side Carnival Score comparison for 2-6 New Orleans street corners |
+| `open_score_lookup` | Opens the private address Carnival Score lookup card without sending the address to the model |
 
 ## Data
 

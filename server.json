@@ -4,10 +4,10 @@
   "title": "Mardi Gras FYI",
   "description": "New Orleans Mardi Gras parade schedules, routes, local advice and calendar export. Free, no auth.",
   "repository": {
-    "url": "https://github.com/andrewedunn/mardigras-fyi-mcp",
+    "url": "https://github.com/DunnWithAI/mardigras-fyi-mcp",
     "source": "github"
   },
-  "version": "0.8.0",
+  "version": "0.9.0",
   "websiteUrl": "https://mardigras.fyi/",
   "icons": [
     {

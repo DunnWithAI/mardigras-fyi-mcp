@@ -1,5 +1,7 @@
 # Mardi Gras FYI: MCP server
 
+[![mcptry](https://mcptry.com/badge/fyi.mardigras/mardi-gras)](https://mcptry.com/servers/fyi.mardigras/mardi-gras)
+
 <img src="assets/icon-512.png" alt="" width="96" height="96">
 
 New Orleans Mardi Gras parade schedules, route maps, Carnival Score walkability, local advice and calendar downloads for Orleans Parish, inside your AI assistant. Free, no account, read-only.
